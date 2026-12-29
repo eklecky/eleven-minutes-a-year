@@ -24,7 +24,7 @@ export const SOURCES = {
       ref: 'Berakhot 59b',
       url: `${SEFARIA}Berakhot.59b`,
       hebrew: 'הָרוֹאֶה חַמָּה בִּתְקוּפָתָהּ … אוֹמֵר: בָּרוּךְ ... עוֹשֵׂה בְרֵאשִׁית. וְאֵימַת הָוֵי? אָמַר אַבָּיֵי: כׇּל עֶשְׂרִין וּתְמָנְיָא שְׁנִין, וְהָדַר מַחְזוֹר וְנָפְלָה תְּקוּפַת נִיסָן בְּשַׁבְּתַאי, בְּאוּרְתָּא דִּתְלָת נַגְהֵי אַרְבַּע',
-      english: '“One who sees the sun at its turning point … says: Blessed is the Maker of creation. And when is that? Abaye said: every 28 years, when the cycle comes round again and the Nisan tekufah falls in Saturn, on the evening after the third day, going into the fourth.”',
+      english: '“One who sees the sun at its turning point … says: Blessed ... is the Maker of creation. And when is that? Abaye said: every 28 years, when the cycle comes round again and the Nisan tekufah falls in Saturn, on the evening after the third day, going into the fourth.”',
     },
     eruvin,
     {

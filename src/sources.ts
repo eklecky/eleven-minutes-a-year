@@ -39,7 +39,7 @@ export const SOURCES = {
       ref: 'Ta’anit 10a',
       url: `${SEFARIA}Taanit.10a`,
       hebrew: 'תַּנְיָא, חֲנַנְיָה אוֹמֵר: וּבַגּוֹלָה, עַד שִׁשִּׁים בַּתְּקוּפָה. אָמַר רַב הוּנָא בַּר חִיָּיא אָמַר שְׁמוּאֵל: הֲלָכָה כַּחֲנַנְיָה. … אָמַר רַב פָּפָּא, הִלְכְתָא: יוֹם שִׁשִּׁים כִּלְאַחַר שִׁשִּׁים',
-      english: '"It was taught: Ḥananya says: In the diaspora, they do not ask for rain until sixty days into the tekufah. Rav Huna bar Ḥiyya said in the name of Shmuel: The halakhah follows Ḥananya. ... Rav Pappa said: The halakhah is that the sixtieth day is treated as a day after sixty."',
+      english: '“It was taught: Ḥananya says: In the diaspora, [they do not ask for rain] until sixty days into the tekufah. Rav Huna bar Ḥiyya said in the name of Shmuel: The halakhah follows Ḥananya. ... Rav Pappa said: The halakhah is that the sixtieth day is treated as a day after sixty.”',
       note: 'So the request begins on the sixtieth day itself.',
     },
     eruvin,
@@ -49,7 +49,7 @@ export const SOURCES = {
       ref: 'Deuteronomy 16:1',
       url: `${SEFARIA}Deuteronomy.16.1`,
       hebrew: 'שָׁמוֹר אֶת חֹדֶשׁ הָאָבִיב',
-      english: '"Observe the month of Abib [spring].”',
+      english: '“Observe the month of Abib [spring].”',
     },
     {
       ref: 'Rosh Hashanah 21a',

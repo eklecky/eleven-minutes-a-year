@@ -23,7 +23,7 @@ export function talUmatar(gYear: number, length: YearLength) {
 const isLeap = (y: number) => (7 * y + 1) % 19 < 7
 
 /** 1 Tishrei of a Jewish year, in days since day 0, with the four postponements. */
-function roshHashanah(y: number): number {
+export function roshHashanah(y: number): number {
   const molad = MOLAD_TOHU + Math.floor((235 * y - 234) / 19) * MONTH
   let day = Math.floor(molad / PARTS_PER_DAY)
   const parts = molad % PARTS_PER_DAY

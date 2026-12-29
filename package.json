@@ -11,6 +11,8 @@
     "test": "vitest"
   },
   "dependencies": {
+    "@fontsource/assistant": "^6.0.0",
+    "@fontsource/frank-ruhl-libre": "^6.0.0",
     "astronomy-engine": "^2.1.19",
     "d3-scale": "^4.0.3",
     "d3-selection": "^3.0.1",

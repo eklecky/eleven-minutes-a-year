@@ -78,6 +78,12 @@ function Birkat({ year, length }: Props) {
         So the 28-year cycle rests on two assumptions: a year of exactly 365¼ days, and a sun
         whose first season began in Nisan.
       </p>
+      <p>
+        <strong>What if the sun had started in Tishrei instead?</strong> The Talmud records that view of
+        creation too (Rosh Hashanah 10b–11a). Shmuel’s cycle would then bring the blessing six months
+        later, on {longDate(next + 182)} instead of {longDate(next)}. This is only a thought experiment:
+        as far as we know, nobody has practiced it.
+      </p>
     </EventRow>
   )
 }

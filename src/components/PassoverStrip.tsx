@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { scaleLinear } from 'd3-scale'
 import { MAX_YEAR, MIN_YEAR, longDate, plural } from '../dates'
 import { drift } from '../drift'
+import { passover } from '../events'
 import { passoverCycle, passoverPoint } from '../passoverCycle'
 import type { YearLength } from '../tekufot'
 
@@ -47,6 +48,7 @@ export function PassoverStrip({ year, length, onYearChange }: Props) {
   const x = scaleLinear([first - 0.5, last + 0.5], [M.left, Math.max(width - M.right, M.left + 1)])
   const labelEvery = width < 520 ? 4 : 2
   const spring = length === 'measured' ? null : drift(year)[length]
+  const early = points.filter((p) => passover(p.year, length).daysAfterTekufah < 0).length
 
   const pick = (clientX: number, svg: SVGSVGElement) => {
     const at = Math.round(x.invert(clientX - svg.getBoundingClientRect().left))
@@ -102,7 +104,8 @@ export function PassoverStrip({ year, length, onYearChange }: Props) {
       </div>
       {spring !== null && length !== 'measured' && (
         <p className="spring-note">
-          <i className={`key ${length}`} />{SPRING[length]} at this line. Passovers below it come before spring by his count.
+          <i className={`key ${length}`} />{SPRING[length]} at this line. By his count, {early === 0 ? 'none' : early} of
+          these {points.length} Passovers {early === 1 ? 'comes' : 'come'} before spring.
         </p>
       )}
       <p className="explain" aria-live="polite">{explain(year)}</p>

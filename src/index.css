@@ -109,6 +109,7 @@ summary { width: fit-content; padding-block: 0.35rem; cursor: pointer; font-weig
 .why h4 { margin: 1.5rem 0 0.75rem; font-size: 1.0625rem; }
 blockquote { margin: 0 0 1.5rem; }
 blockquote [lang='he'] { margin-bottom: 0.4rem; font: 400 1.3125rem/1.6 var(--serif); }
+.source-note { color: var(--ink-soft); }
 cite { font-style: normal; }
 a { color: inherit; text-underline-offset: 0.15em; }
 footer { padding: 1.5rem var(--gutter) 3rem; }

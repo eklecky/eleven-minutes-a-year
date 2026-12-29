@@ -15,7 +15,7 @@ export default function App() {
         <h1>Eleven Minutes a Year</h1>
         <p>
           The Talmudic sage Shmuel counted a solar year of 365¼ days, about eleven minutes longer
-          than the sun’s. Two Jewish dates still follow his count, and those minutes have been
+          than a solar year's actual length. Two Jewish dates still follow his count, and those minutes have been
           adding up. Change the year length to see what moves.
         </p>
       </header>

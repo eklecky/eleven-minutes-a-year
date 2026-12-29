@@ -3,17 +3,19 @@ export interface Source {
   url: string
   hebrew?: string
   english: string
+  note?: string
 }
 
-// Hebrew and Aramaic are quoted from the traditional texts; "english" is our own
-// translation, or a summary where there is no Hebrew.
+// "english" translates exactly what "hebrew" quotes, or summarizes where there is no
+// Hebrew. Anything we add in explanation goes in "note".
 const SEFARIA = 'https://www.sefaria.org/'
 
 const eruvin: Source = {
   ref: 'Eruvin 56a',
   url: `${SEFARIA}Eruvin.56a`,
-  hebrew: 'וְאֵין בֵּין תְּקוּפָה לִתְקוּפָה אֶלָּא תִּשְׁעִים וְאֶחָד יוֹם וְשֶׁבַע שָׁעוֹת וּמֶחֱצָה',
-  english: 'Shmuel: “Between one tekufah and the next there are exactly 91 days and seven and a half hours.” Four of those make 365¼ days.',
+  hebrew: 'אָמַר שְׁמוּאֵל: … וְאֵין בֵּין תְּקוּפָה לִתְקוּפָה אֶלָּא תִּשְׁעִים וְאֶחָד יוֹם וְשֶׁבַע שָׁעוֹת וּמֶחֱצָה',
+  english: '“Shmuel said: … And between one tekufah and the next there are exactly 91 days and seven and a half hours.”',
+  note: 'Four of those make 365¼ days.',
 }
 
 export const SOURCES = {
@@ -30,8 +32,9 @@ export const SOURCES = {
     {
       ref: 'Ta’anit 10a',
       url: `${SEFARIA}Taanit.10a`,
-      hebrew: 'תַּנְיָא, חֲנַנְיָה אוֹמֵר: וּבַגּוֹלָה, עַד שִׁשִּׁים בַּתְּקוּפָה. אָמַר רַב הוּנָא בַּר חִיָּיא אָמַר שְׁמוּאֵל: הֲלָכָה כַּחֲנַנְיָה',
-      english: '“Ḥananya says: And in the diaspora, not until sixty days into the season. Rav Huna bar Ḥiyya said in Shmuel’s name: The law follows Ḥananya.” Rav Pappa then rules that the sixtieth day itself already counts.',
+      hebrew: 'תַּנְיָא, חֲנַנְיָה אוֹמֵר: וּבַגּוֹלָה, עַד שִׁשִּׁים בַּתְּקוּפָה. אָמַר רַב הוּנָא בַּר חִיָּיא אָמַר שְׁמוּאֵל: הֲלָכָה כַּחֲנַנְיָה. … אָמַר רַב פָּפָּא, הִלְכְתָא: יוֹם שִׁשִּׁים כִּלְאַחַר שִׁשִּׁים',
+      english: '“It was taught: Ḥananya says: And in the diaspora, not until sixty days into the season. Rav Huna bar Ḥiyya said in Shmuel’s name: The law follows Ḥananya. … Rav Pappa said: The law is that the sixtieth day is like after sixty.”',
+      note: 'So the request begins on the sixtieth day itself.',
     },
     eruvin,
   ],
@@ -40,13 +43,13 @@ export const SOURCES = {
       ref: 'Deuteronomy 16:1',
       url: `${SEFARIA}Deuteronomy.16.1`,
       hebrew: 'שָׁמוֹר אֶת חֹדֶשׁ הָאָבִיב',
-      english: '“Keep the month of spring,” and make the Passover in it.',
+      english: '“Keep the month of spring.”',
     },
     {
       ref: 'Rosh Hashanah 21a',
       url: `${SEFARIA}Rosh_Hashanah.21a`,
-      hebrew: 'כד חזית דמשכה תקופת טבת עד שיתסר בניסן, עברה לההיא שתא',
-      english: 'Rav Huna bar Avin to Rava: “When you see the winter season stretching to the sixteenth of Nisan, make that year a leap year.”',
+      hebrew: 'שלח ליה רב הונא בר אבין לרבא: כד חזית דמשכה תקופת טבת עד שיתסר בניסן, עברה לההיא שתא',
+      english: '“Rav Huna bar Avin sent to Rava: When you see the winter season stretching to the sixteenth of Nisan, make that year a leap year.”',
     },
     {
       ref: 'Maimonides, Kiddush HaChodesh 10:6',

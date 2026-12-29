@@ -48,7 +48,7 @@ function Birkat({ year, length }: Props) {
     <EventRow name="Birkat HaChamah" about="The blessing on the sun’s return to its place at creation."
       headline={headline} facts={facts} sources={SOURCES.birkat}>
       <p>
-        In this tradition, the first spring tekufah (equinox) fell at the very start of a Wednesday, the day
+        In this tradition, the first spring tekufah (the calculated equinox) fell at the very start of a Wednesday, the day
         Genesis places the sun in the sky. The Jewish day begins in the evening, so that is Tuesday
         at 6 pm. The blessing is said the morning after the tekufah returns to that weekday and hour.
       </p>
@@ -100,7 +100,7 @@ function Rain({ year, length }: Props) {
     <EventRow name="V’ten tal umatar" about="When the diaspora begins asking for rain."
       headline={longDate(evening)} facts={facts} sources={SOURCES.talUmatar}>
       <p>
-        The Talmud has the diaspora wait until the sixtieth day after the autumn tekufah (equinox),
+        The Talmud has the diaspora wait until the sixtieth day from the autumn tekufah (equinox), counting the day it falls on,
         following Babylonia, where rain was needed later than in the land of Israel.
       </p>
       <ol>

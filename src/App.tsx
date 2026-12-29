@@ -16,7 +16,7 @@ export default function App() {
         <p>
           The Talmudic sage Shmuel counted a solar year of 365¼ days, about eleven minutes longer
           than a solar year's actual length. Two Jewish dates still follow his count, and those minutes have been
-          adding up. Change the year length to see what moves.
+          adding up.Each of his seasons starts at a tekufah, his calculated equinox or solstice. Change the year length to see what moves.
         </p>
       </header>
       <div className="controls">

@@ -13,11 +13,12 @@ export default function App() {
     <>
       <header className="masthead">
         <h1>Eleven Minutes a Year</h1>
-        <p>
-          The Talmudic sage Shmuel counted a solar year of 365¼ days, about eleven minutes longer
-          than a solar year's actual length. Two Jewish dates still follow his count, and those minutes have been
-          adding up.Each of his seasons starts at a tekufah, his calculated equinox or solstice. Change the year length to see what moves.
-        </p>
+       <p>
+        The Talmudic sage Shmuel calculated a solar year of 365¼ days, about eleven minutes longer
+        than the sun’s actual year. Those minutes have been adding up for centuries. Each of his
+        seasons begins at a tekufah, his calculated equinox or solstice, and two Jewish observances
+        still depend on them. Change the year length to see what moves.
+      </p>
       </header>
       <div className="controls">
         <YearPicker year={year} onChange={setYear} />

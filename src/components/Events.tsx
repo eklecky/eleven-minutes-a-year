@@ -48,8 +48,9 @@ function Birkat({ year, length }: Props) {
     <EventRow name="Birkat HaChamah" about="The blessing on the sun’s return to its place at creation."
       headline={headline} facts={facts} sources={SOURCES.birkat}>
       <p>
-        In this tradition, the first spring tekufah (the calculated equinox) fell at the very start of a Wednesday, the day
-        Genesis places the sun in the sky. The Jewish day begins in the evening, so that is Tuesday
+        In this tradition, the first spring tekufah (the calculated equinox) fell at the beginning of
+        Wednesday, the day Genesis describes the creation of the sun and moon. The Jewish day begins
+        in the evening, which these calculations fix at 6 pm, so the beginning of Wednesday is Tuesday
         at 6 pm. The blessing is said the morning after the tekufah returns to that weekday and hour.
       </p>
       {length === 'shmuel' && (

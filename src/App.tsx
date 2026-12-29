@@ -32,7 +32,7 @@ export default function App() {
           A tekufah is the start of a season: an equinox or a solstice. Traditional tekufot are
           calculated from the first Nisan; measured ones are computed
           with <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a>. Times are
-          Jerusalem mean time. Translations are our own. This page explains the calendar and
+          Jerusalem mean time. Translations are our own or adapted from Sefaria via <a href="https://www.sefaria.org">Sefaria</a>. This page explains the calendar and
           isn’t a guide to practice.
         </p>
       </footer>

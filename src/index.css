@@ -112,6 +112,31 @@ blockquote [lang='he'] { margin-bottom: 0.4rem; font: 400 1.3125rem/1.6 var(--se
 .source-note { margin-block: 0.5rem; padding-left: 0.75rem; border-left: 3px solid var(--rule); color: var(--ink-soft); }
 cite { font-style: normal; }
 a { color: inherit; text-underline-offset: 0.15em; }
+/* Passover's 19-year strip */
+.strip { max-width: 42rem; margin: 1.5rem 0 1rem; }
+.strip h4 { margin-bottom: 0.35rem; font-size: 1.1875rem; }
+.strip-key { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; margin: 0.75rem 0; padding: 0; list-style: none; }
+.strip-key svg { margin-right: 0.45rem; vertical-align: -2px; }
+.strip-plot { height: 270px; }
+.strip-plot svg { display: block; cursor: pointer; }
+.strip .ordinary { fill: var(--ink-soft); }
+.strip .leap { fill: #b0306a; }
+.strip .step { stroke: var(--ink-soft); stroke-width: 1.5; opacity: 0.55; }
+.strip .step.leap { stroke: #b0306a; opacity: 1; }
+.strip .rule { stroke: var(--rule); }
+.strip .equinox-line { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.strip .spring { stroke-width: 2.5; }
+.strip .spring.shmuel { stroke: var(--shmuel); }
+.strip .spring.ravAdda { stroke: var(--rav-adda); }
+.strip .chosen-year { fill: #dfe5f4; }
+.strip .axis { fill: var(--ink-soft); font-size: 14px; font-variant-numeric: tabular-nums; }
+.strip .value { fill: var(--ink); font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.strip .spring-note { margin-top: 0.5rem; color: var(--ink-soft); }
+.strip .explain { margin-top: 0.75rem; font-weight: 600; }
+.strip-nav { display: flex; gap: 0.75rem; margin-top: 0.75rem; }
+.strip-nav button { min-height: 2.75rem; padding: 0 1rem; border: 1px solid var(--rule); border-radius: 6px; background: none; cursor: pointer; }
+.strip-nav button:hover:not(:disabled) { background: #dfe5f4; }
+
 footer { padding: 1.5rem var(--gutter) 3rem; }
 footer p { max-width: 46rem; padding-top: 1.5rem; color: var(--ink-soft); font-size: 1rem; }
 

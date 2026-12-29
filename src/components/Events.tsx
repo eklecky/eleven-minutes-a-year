@@ -6,6 +6,7 @@ import { SOURCES } from '../sources'
 import { tekufah } from '../tekufot'
 import type { Season, YearLength } from '../tekufot'
 import { EventRow } from './EventRow'
+import { PassoverStrip } from './PassoverStrip'
 
 interface Props {
   year: number
@@ -119,7 +120,11 @@ function Rain({ year, length }: Props) {
   )
 }
 
-function Pesach({ year, length }: Props) {
+interface EventsProps extends Props {
+  onYearChange: (year: number) => void
+}
+
+function Pesach({ year, length, onYearChange }: EventsProps) {
   const { date, daysAfterTekufah: days } = passover(year, length)
   const position = days === 0 ? `On the day of ${WHOSE[length].tekufah} spring tekufah`
     : `${plural(Math.abs(days), 'day')} ${days > 0 ? 'after' : 'before'} ${WHOSE[length].tekufah} spring tekufah`
@@ -128,9 +133,10 @@ function Pesach({ year, length }: Props) {
     <EventRow name="Passover" about="15 Nisan, in the month of spring."
       headline={longDate(date)}
       facts={[`${weekdayName(date)}, ${hebrewDate(date)}, beginning the evening before`, position, calendarName(date)]}
-      sources={SOURCES.passover}>
+      sources={SOURCES.passover}
+      chart={<PassoverStrip year={year} length={length} onYearChange={onYearChange} />}>
       <p>
-        <strong>Switching between Shmuel, Rav Adda and Measured doesn’t move Passover</strong> It
+        <strong>Switching between Shmuel, Rav Adda and Measured doesn’t move Passover.</strong> It
         is always 15 Nisan, and its civil date comes from counting lunar months, with a leap month
         in 7 of every 19 years to hold Nisan in the spring. What the switch changes is when spring
         begins, and so how far into it Passover falls.
@@ -148,7 +154,7 @@ function Pesach({ year, length }: Props) {
   )
 }
 
-export function Events({ year, length }: Props) {
+export function Events({ year, length, onYearChange }: EventsProps) {
   return (
     <section className="events" aria-labelledby="events-title">
       <h2 id="events-title">The dates in {year}, by {WHOSE[length].year}</h2>
@@ -163,7 +169,7 @@ export function Events({ year, length }: Props) {
       )}
       <Birkat year={year} length={length} />
       <Rain year={year} length={length} />
-      <Pesach year={year} length={length} />
+      <Pesach year={year} length={length} onYearChange={onYearChange} />
     </section>
   )
 }

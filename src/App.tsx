@@ -25,7 +25,7 @@ export default function App() {
       </div>
       <main>
         <Timeline year={year} length={length} onYearChange={setYear} />
-        <Events year={year} length={length} />
+        <Events year={year} length={length} onYearChange={setYear} />
       </main>
       <footer>
         <p>

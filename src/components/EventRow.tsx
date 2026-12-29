@@ -7,10 +7,11 @@ interface Props {
   headline: string
   facts: string[]
   sources: Source[]
+  chart?: ReactNode
   children: ReactNode // the "Why this date?" explanation
 }
 
-export function EventRow({ name, about, headline, facts, sources, children }: Props) {
+export function EventRow({ name, about, headline, facts, sources, chart, children }: Props) {
   return (
     <article className="event">
       <header>
@@ -20,6 +21,7 @@ export function EventRow({ name, about, headline, facts, sources, children }: Pr
       <div className="answer">
         <p className="headline">{headline}</p>
         {facts.map((fact) => <p key={fact}>{fact}</p>)}
+        {chart}
         <details>
           <summary>Why this date?</summary>
           <div className="why">

@@ -20,7 +20,7 @@ export function talUmatar(gYear: number, length: YearLength) {
   return { evening, firstSaid }
 }
 
-const isLeap = (y: number) => (7 * y + 1) % 19 < 7
+export const isLeap = (y: number) => (7 * y + 1) % 19 < 7
 
 /** 1 Tishrei of a Jewish year, in days since day 0, with the four postponements. */
 export function roshHashanah(y: number): number {

@@ -3,6 +3,7 @@ import { MAX_YEAR, MIN_YEAR, clock, longDate } from './dates'
 import { drift, nextBirkatYear } from './drift'
 import { birkatHachamah, passover } from './events'
 import { hebrewDate } from './hebrew'
+import { passoverCycle } from './passoverCycle'
 import { tekufah } from './tekufot'
 
 describe('hebrewDate', () => {
@@ -50,5 +51,23 @@ describe('drift', () => {
     expect(nextBirkatYear(2026)).toBe(2037)
     expect(nextBirkatYear(2037)).toBe(2037)
     expect(birkatHachamah(nextBirkatYear(2038), 'shmuel')).not.toBeNull()
+  })
+})
+
+describe('passoverCycle', () => {
+  it('covers 2017 to 2035 for any year between them', () => {
+    for (const year of [2017, 2026, 2035]) {
+      const cycle = passoverCycle(year)
+      expect(cycle[0].year).toBe(2017)
+      expect(cycle).toHaveLength(19)
+      expect(cycle.filter((p) => p.leap).map((p) => p.year - 2016)).toEqual([3, 6, 8, 11, 14, 17, 19])
+    }
+  })
+
+  it('moves later only after a leap month', () => {
+    const cycle = passoverCycle(2026)
+    for (let i = 1; i < cycle.length; i++) {
+      expect(cycle[i].days > cycle[i - 1].days).toBe(cycle[i].leap)
+    }
   })
 })

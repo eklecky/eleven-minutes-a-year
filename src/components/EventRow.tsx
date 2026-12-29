@@ -29,7 +29,7 @@ export function EventRow({ name, about, headline, facts, sources, children }: Pr
               <blockquote key={s.ref}>
                 {s.hebrew && <p lang="he" dir="rtl">{s.hebrew}</p>}
                 <p>{s.english}</p>
-                {s.note && <p className="source-note">{s.note}</p>}
+                {s.note && <p className="source-note"><strong>Note:</strong> {s.note}</p>}
                 <cite><a href={s.url} target="_blank" rel="noreferrer">{s.ref}</a></cite>
               </blockquote>
             ))}

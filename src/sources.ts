@@ -23,7 +23,7 @@ export const SOURCES = {
     {
       ref: 'Berakhot 59b',
       url: `${SEFARIA}Berakhot.59b`,
-      hebrew: 'הרואה חמה בתקופתה … אומר ברוך עושה בראשית. ואימת הוי? אמר אביי: כל כ״ח שנין, והדר מחזור ונפלה תקופת ניסן בשבתאי, באורתא דתלת נגהי ארבע',
+      hebrew: 'הָרוֹאֶה חַמָּה בִּתְקוּפָתָהּ … אוֹמֵר: בָּרוּךְ עוֹשֵׂה בְרֵאשִׁית. וְאֵימַת הָוֵי? אָמַר אַבָּיֵי: כׇּל עֶשְׂרִין וּתְמָנְיָא שְׁנִין, וְהָדַר מַחְזוֹר וְנָפְלָה תְּקוּפַת נִיסָן בְּשַׁבְּתַאי, בְּאוּרְתָּא דִּתְלָת נַגְהֵי אַרְבַּע',
       english: '“One who sees the sun at its turning point … says: Blessed is the Maker of creation. And when is that? Abaye said: every 28 years, when the cycle comes round again and the Nisan tekufah falls in Saturn, on the evening after the third day, going into the fourth.”',
     },
     eruvin,
@@ -48,7 +48,7 @@ export const SOURCES = {
     {
       ref: 'Rosh Hashanah 21a',
       url: `${SEFARIA}Rosh_Hashanah.21a`,
-      hebrew: 'שלח ליה רב הונא בר אבין לרבא: כד חזית דמשכה תקופת טבת עד שיתסר בניסן, עברה לההיא שתא',
+      hebrew: 'שְׁלַח לֵיהּ רַב הוּנָא בַּר אָבִין לְרָבָא: כַּד חָזֵית דְּמָשְׁכָה תְּקוּפַת טֵבֵת עַד שִׁיתְּסַר בְּנִיסָן, עַבְּרַהּ לְהַהִיא שַׁתָּא',
       english: '“Rav Huna bar Avin sent to Rava: When you see the winter season stretching to the sixteenth of Nisan, make that year a leap year.”',
     },
     {

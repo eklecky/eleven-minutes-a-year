@@ -116,6 +116,10 @@ function Rain({ year, length }: Props) {
         closely than he does, so the civil date slowly moves later: it falls on December 4 or 5
         now, and will move to December 5 or 6 after 2100.
       </p>
+      <p>
+        The timeline above measures spring, where Shmuel is about 18 days late today. In autumn he is
+        only about 14 or 15 days late, because real seasons aren’t equal in length and his are.
+      </p>
     </EventRow>
   )
 }

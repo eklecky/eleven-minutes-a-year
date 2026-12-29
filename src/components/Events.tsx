@@ -16,7 +16,7 @@ interface Props {
 const WHOSE: Record<YearLength, { tekufah: string; year: string }> = {
   shmuel: { tekufah: 'Shmuel’s', year: 'Shmuel’s year' },
   ravAdda: { tekufah: 'Rav Adda’s', year: 'Rav Adda’s year' },
-  measured: { tekufah: 'the measured', year: 'the measured year' },
+  measured: { tekufah: 'the real', year: 'the real solar year' },
 }
 
 function describeTekufah(year: number, season: Season, length: YearLength): string {
@@ -141,7 +141,7 @@ function Pesach({ year, length, onYearChange }: EventsProps) {
       sources={SOURCES.passover}
       chart={<PassoverStrip year={year} length={length} onYearChange={onYearChange} />}>
       <p>
-        <strong>Switching between Shmuel, Rav Adda and Measured doesn’t move Passover.</strong> It
+        <strong>Switching between Shmuel, Rav Adda and the real sun doesn’t move Passover.</strong> It
         is always 15 Nisan, and its civil date comes from counting lunar months, with a leap month
         in 7 of every 19 years to hold Nisan in the spring. What the switch changes is when spring
         begins, and so how far into it Passover falls.
@@ -167,7 +167,7 @@ export function Events({ year, length, onYearChange }: EventsProps) {
         <p className="note">This is a what-if. In practice, the blessing on the sun and the request for rain follow Shmuel.</p>
       )}
       {length === 'measured' && isApproximate(year) && (
-        <p className="note">For years this far away, dates based on the measured sun are approximate.</p>
+        <p className="note">For years this far away, dates based on the real sun are approximate.</p>
       )}
       {year < 1000 && (
         <p className="note">These are today’s rules worked backward. The calculated calendar took its final form over the first millennium, so people living in {year} may have kept other dates.</p>

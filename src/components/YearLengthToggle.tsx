@@ -8,7 +8,7 @@ interface Props {
 const OPTIONS: { value: YearLength; name: string; days: string }[] = [
   { value: 'shmuel', name: 'Shmuel', days: '365.25 days' },
   { value: 'ravAdda', name: 'Rav Adda', days: 'about 365.2468 days' },
-  { value: 'measured', name: 'Measured', days: 'about 365.2422 days' },
+  { value: 'measured', name: 'Real Sun', days: 'about 365.2422 days' },
 ]
 
 export function YearLengthToggle({ length, onChange }: Props) {

@@ -123,7 +123,7 @@ export function Timeline({ year, length, onYearChange }: Props) {
       </div>
       <div ref={box} className="plot">
         <svg ref={svg} width={width} height={HEIGHT} role="img"
-          aria-label={`Days between the measured spring equinox and each traditional spring tekufah. In ${year}, Shmuel’s is ${describe(selected.shmuel)} and Rav Adda’s is ${describe(selected.ravAdda)}.`}
+          aria-label={`Days between the real spring equinox and each traditional spring tekufah. In ${year}, Shmuel’s is ${describe(selected.shmuel)} and Rav Adda’s is ${describe(selected.ravAdda)}.`}
           onPointerMove={(e) => setHover(yearAt(e.clientX))}
           onPointerLeave={() => setHover(null)}
           onClick={(e) => onYearChange(yearAt(e.clientX))}>
@@ -169,7 +169,7 @@ export function Timeline({ year, length, onYearChange }: Props) {
       <figcaption>
         Drag to move through time, and select any point to choose its year.
         {blessings.length > 0 ? ' Rings on Shmuel’s line mark Birkat HaChamah.' : ' Zoom in to see each Birkat HaChamah.'}
-        {' '}Before 1700 and after 2200, the measured equinox is approximate.
+        {' '}Before 1700 and after 2200, the real equinox is approximate.
       </figcaption>
       <details className="table">
         <summary>Show as a table</summary>

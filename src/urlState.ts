@@ -10,7 +10,7 @@ export interface Choice {
 const NAMES: Record<YearLength, string> = {
   shmuel: 'shmuel',
   ravAdda: 'rav-adda',
-  measured: 'measured',
+  measured: 'real',
 }
 
 /** The address for a choice. */

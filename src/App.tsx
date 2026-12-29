@@ -53,7 +53,7 @@ export default function App() {
       <footer>
         <p>
           A tekufah is the start of a season: an equinox or a solstice. Traditional tekufot are
-          calculated from the first Nisan; measured ones are computed
+          calculated from the first Nisan; actual ones are computed
           with <a href="https://github.com/cosinekitty/astronomy">Astronomy Engine</a>. Times are
           Jerusalem mean time. Talmud translations are our own or adapted from the Koren Steinsaltz translation (William
           Davidson edition, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC</a>),

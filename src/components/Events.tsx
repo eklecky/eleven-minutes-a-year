@@ -130,9 +130,10 @@ function Pesach({ year, length }: Props) {
       facts={[`${weekdayName(date)}, ${hebrewDate(date)}, beginning the evening before`, position, calendarName(date)]}
       sources={SOURCES.passover}>
       <p>
-        <strong>The date is the same whichever year you choose.</strong> It comes from counting
-        lunar months, with a leap month in 7 of every 19 years to hold Nisan in the spring. What
-        changes is where spring begins, and so how far into it Passover falls.
+        <strong>Switching between Shmuel, Rav Adda and Measured doesn’t move Passover</strong> It
+        is always 15 Nisan, and its civil date comes from counting lunar months, with a leap month
+        in 7 of every 19 years to hold Nisan in the spring. What the switch changes is when spring
+        begins, and so how far into it Passover falls.
       </p>
       <p>
         By {WHOSE[length].year}, spring begins {describeTekufah(year, 'nisan', length)}.

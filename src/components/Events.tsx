@@ -45,7 +45,7 @@ function Birkat({ year, length }: Props) {
   }
 
   return (
-    <EventRow name="Birkat HaChamah" about="The blessing on the sun’s return to its place at creation."
+    <EventRow id="birkat-hachamah" name="Birkat HaChamah" about="The blessing on the sun’s return to its place at creation."
       headline={headline} facts={facts} sources={SOURCES.birkat}>
       <p>
         In this tradition, the first spring tekufah (the calculated equinox) fell at the beginning of
@@ -98,7 +98,7 @@ function Rain({ year, length }: Props) {
   facts.push(calendarName(evening))
 
   return (
-    <EventRow name="V’ten tal umatar" about="When the diaspora begins asking for rain."
+    <EventRow id="tal-umatar" name="V’ten tal umatar" about="When the diaspora begins asking for rain."
       headline={longDate(evening)} facts={facts} sources={SOURCES.talUmatar}>
       <p>
         The Talmud has the diaspora wait until the sixtieth day from the autumn tekufah (equinox), counting the day it falls on,
@@ -135,7 +135,7 @@ function Pesach({ year, length, onYearChange }: EventsProps) {
     : `${plural(Math.abs(days), 'day')} ${days > 0 ? 'after' : 'before'} ${WHOSE[length].tekufah} spring tekufah`
 
   return (
-    <EventRow name="Passover" about="15 Nisan, in the month of spring."
+    <EventRow id="passover" name="Passover" about="15 Nisan, in the month of spring."
       headline={longDate(date)}
       facts={[`${weekdayName(date)}, ${hebrewDate(date)}, beginning the evening before`, position, calendarName(date)]}
       sources={SOURCES.passover}

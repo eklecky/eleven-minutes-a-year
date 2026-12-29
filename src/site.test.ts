@@ -5,6 +5,7 @@ import { birkatHachamah, passover } from './events'
 import { hebrewDate } from './hebrew'
 import { passoverCycle } from './passoverCycle'
 import { tekufah } from './tekufot'
+import { fromSearch, toSearch } from './urlState'
 
 describe('hebrewDate', () => {
   it('agrees with Intl for every day from 1900 to 2100', () => {
@@ -68,6 +69,22 @@ describe('passoverCycle', () => {
     const cycle = passoverCycle(2026)
     for (let i = 1; i < cycle.length; i++) {
       expect(cycle[i].days > cycle[i - 1].days).toBe(cycle[i].leap)
+    }
+  })
+})
+
+describe('addresses', () => {
+  const fallback = { year: 2026, length: 'shmuel' } as const
+
+  it('reads back every choice it writes', () => {
+    for (const length of ['shmuel', 'ravAdda', 'measured'] as const) {
+      expect(fromSearch(toSearch({ year: 2037, length }), fallback)).toEqual({ year: 2037, length })
+    }
+  })
+
+  it('ignores anything missing or invalid', () => {
+    for (const bad of ['', '?year=50&by=nobody', '?year=9999', '?year=abc', '?year=2037.5']) {
+      expect(fromSearch(bad, fallback)).toEqual(fallback)
     }
   })
 })

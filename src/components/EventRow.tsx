@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import type { Source } from '../sources'
 
 interface Props {
+  id: string // used by links to this section
   name: string
   about: string
   headline: string
@@ -11,9 +12,9 @@ interface Props {
   children: ReactNode // the "Why this date?" explanation
 }
 
-export function EventRow({ name, about, headline, facts, sources, chart, children }: Props) {
+export function EventRow({ id, name, about, headline, facts, sources, chart, children }: Props) {
   return (
-    <article className="event">
+    <article id={id} className="event">
       <header>
         <h3>{name}</h3>
         <p>{about}</p>
